@@ -1,77 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JESHA Fashion | Luxury Bags</title>
-<style>
-:root{--cream:#fff8ef;--rose:#b76e79;--gold:#c9a45c;--ink:#241b1b;--muted:#766565}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-header{position:sticky;top:0;z-index:20;background:#fffaf4f5;backdrop-filter:blur(10px);padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #ead9cf}
-.brand{font-size:24px;font-weight:900;letter-spacing:2px;color:var(--rose)}
-nav{display:flex;gap:22px;flex-wrap:wrap}
-nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
-nav a:hover{color:var(--rose)}
-.hero{padding:75px 6%;min-height:490px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;background:linear-gradient(135deg,#f8e9e0,#fff8ef 55%,#ead7c5)}
-.hero-copy{max-width:650px}
-.tag{color:var(--rose);letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:bold}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:18px 0;color:#382323}
-.hero p{font-size:18px;line-height:1.7;color:var(--muted)}
-.cta{display:inline-block;background:var(--rose);color:white;padding:14px 26px;border-radius:28px;text-decoration:none;font-weight:bold;margin-top:15px}
-.cta:hover{background:#96545e}
-.hero-art{min-height:300px;border-radius:28px;background:linear-gradient(145deg,#d5b39a,#f7e8da 48%,#b76e79);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:25px;box-shadow:0 18px 45px #7d4a3520}
-.hero-art span{font-size:clamp(28px,4vw,48px);font-weight:900;letter-spacing:3px;text-shadow:0 3px 12px #57352b55}
-section{padding:65px 6%}
-.heading{text-align:center;font-size:34px;margin:0 0 12px;color:#382323}
-.sub{text-align:center;color:var(--muted);line-height:1.7;max-width:650px;margin:0 auto 35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1250px;margin:auto}
-.card{background:white;border-radius:18px;overflow:hidden;border:1px solid #ead9cf;box-shadow:0 8px 25px #4b30200c;transition:.25s}
-.card:hover{transform:translateY(-6px);box-shadow:0 15px 35px #4b302018}
-.card img{width:100%;height:270px;object-fit:cover;display:block;background:#f0e4dc}
-.info{padding:20px;text-align:center}
-.info h3{margin:5px 0 10px;font-size:21px;color:var(--rose)}
-.info p{color:var(--muted);line-height:1.6;margin:0}
-.order{display:inline-block;margin-top:15px;padding:11px 18px;background:#21834b;color:white;text-decoration:none;border-radius:24px;font-weight:bold}
-.order:hover{background:#176739}
-.about{background:#f0e1d8;text-align:center}
-.about p{max-width:750px;margin:auto;color:#655454;line-height:1.8}
-.contact{text-align:center}
-.contact p{color:var(--muted);line-height:1.7}
-footer{background:#382323;color:#f9e8dd;text-align:center;padding:25px;font-size:13px}
-@media(max-width:700px){header{flex-direction:column}nav{justify-content:center;gap:15px}.hero{grid-template-columns:1fr;padding:55px 5%;text-align:center}.hero-art{min-height:200px}section{padding:48px 5%}.card img{height:245px}}
-</style>
-</head>
-<body>
-<header>
-  <div class="brand">JESHA FASHION</div>
-  <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-<section class="hero" id="home">
-  <div class="hero-copy">
-    <div class="tag">Everyday elegance • Beautiful style</div>
-    <h1>Find Your Perfect Bag</h1>
-    <p>Discover fashionable bags for school, work, travel and every special moment. Your style, your story.</p>
-    <a class="cta" href="#collection">Shop the Collection</a>
-  </div>
-  <div class="hero-art"><span>STYLE<br>IN EVERY<br>DETAIL</span></div>
-</section>
-<section id="collection">
-  <h2 class="heading">Our Collection</h2>
-  <p class="sub">A lovely bag for every occasion. Browse our collection and message us to ask about price and availability.</p>
-  <div class="grid">
-    <article class="card"><img src="IMG-20261202-WA0012.jpg" alt="Handbag from JESHA Fashion"><div class="info"><h3>Handbags</h3><p>Elegant styles for everyday fashion.</p><a class="order" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20I%20am%20interested%20in%20Handbags">Order on WhatsApp</a></div></article>
-    <article class="card"><img src="IMG-20261202-WA0022.jpg" alt="School bag from JESHA Fashion"><div class="info"><h3>School Bags</h3><p>Practical and stylish for school days.</p><a class="order" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20I%20am%20interested%20in%20School%20Bags">Order on WhatsApp</a></div></article>
-    <article class="card"><img src="IMG-20261202-WA0023.jpg" alt="Office bag from JESHA Fashion"><div class="info"><h3>Office Bags</h3><p>Smart looks for work and business.</p><a class="order" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20I%20am%20interested%20in%20Office%20Bags">Order on WhatsApp</a></div></article>
-    <article class="card"><img src="IMG-20261202-WA0024.jpg" alt="Travel bag from JESHA Fashion"><div class="info"><h3>Travel Bags</h3><p>Ready for your next journey.</p><a class="order" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20I%20am%20interested%20in%20Travel%20Bags">Order on WhatsApp</a></div></article>
-    <article class="card"><img src="IMG-20261202-WA0025.jpg" alt="New bag style from JESHA Fashion"><div class="info"><h3>New Arrivals</h3><p>Explore more styles and new designs.</p><a class="order" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20show%20me%20new%20arrivals">Ask for New Styles</a></div></article>
+20interested%20in%20School%20Bags" target="_blank" rel="noopener">ORDER ON WHATSAPP</a></div></article>
+    <article class="card"><img src="IMG-20261202-WA0023.jpg" alt="Jesha Fashion office bag"><div class="card-content"><h3>Office Bags</h3><p>Smart looks for work and business.</p><a class="btn" href="https://wa.me/94772216826?text=Hello%20Jesha%20Fashion%2C%20I%20am%20interested%20in%20Office%20Bags" target="_blank" rel="noopener">ORDER ON WHATSAPP</a></div></article>
+    <article class="card"><img src="IMG-20261202-WA0024.jpg" alt="Jesha Fashion travel bag"><div class="card-content"><h3>Travel Bags</h3><p>Ready for your next journey.</p><a class="btn" href="https://wa.me/94772216826?text=Hello%20Jesha%20Fashion%2C%20I%20am%20interested%20in%20Travel%20Bags" target="_blank" rel="noopener">ORDER ON WHATSAPP</a></div></article>
+    <article class="card"><img src="IMG-20261202-WA0025.jpg" alt="Jesha Fashion new arrivals"><div class="card-content"><h3>New Arrivals</h3><p>Explore more styles and new designs.</p><a class="btn" href="https://wa.me/94772216826?text=Hello%20Jesha%20Fashion%2C%20please%20show%20me%20new%20styles" target="_blank" rel="noopener">ASK FOR NEW STYLES</a></div></article>
   </div>
 </section>
-<section class="about" id="about"><h2 class="heading">Welcome to JESHA Fashion</h2><p>We bring you beautiful and useful bags for all occasions. Browse the collection and contact us for prices, availability and orders. We are happy to help you choose your favourite bag.</p></section>
-<section class="contact" id="contact"><h2 class="heading">Let's Connect</h2><p>Want to ask about a bag or place an order? Message us directly.</p><a class="cta" href="https://wa.me/94772216826?text=Hello%20JESHA%20Fashion%2C%20I%20would%20like%20to%20enquire%20about%20your%20bags">Chat on WhatsApp</a></section>
+<section class="about" id="about">
+  <div class="about-inner"><div class="kicker">Our story</div><h2 style="font-weight:normal;color:var(--rose-dark)">Style in Every Detail</h2><p>JESHA FASHION brings you beautiful and useful bags for all occasions. Browse our collection, find your favourite style, and contact us to ask about price or place an order.</p></div>
+</section>
+<section class="contact" id="contact">
+  <div class="section-head"><div class="kicker">We are happy to help</div><h2>Contact JESHA FASHION</h2><p>For prices, availability and new styles, message us directly.</p></div>
+  <a class="btn" href="https://wa.me/94772216826?text=Hello%20Jesha%20Fashion" target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+</section>
 </main>
-<footer>© 2026 JESHA Fashion • Style in Every Detail</footer>
+<footer>© 2026 JESHA FASHION • STYLE IN EVERY DETAIL</footer>
 </body>
 </html>
