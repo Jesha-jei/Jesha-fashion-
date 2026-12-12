@@ -7,156 +7,125 @@
 <title>JESHA FASHION | Premium Bags</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#fff8ef;
+ color:#333;
 }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #fff8ef;
-  color: #333;
+header{
+ background:linear-gradient(135deg,#f5d9df,#ffeedd);
+ text-align:center;
+ padding:35px 15px;
 }
 
-header {
-  background: linear-gradient(135deg, #f5d9df, #ffeedd);
-  text-align: center;
-  padding: 35px 15px;
+.logo{
+ width:130px;
+ height:130px;
+ object-fit:contain;
+ display:block;
+ margin:0 auto 12px;
 }
 
-.logo {
-  width: 130px;
-  height: 130px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto 12px;
+header h1{
+ color:#8e3655;
+ font-size:34px;
+ margin:8px;
+ letter-spacing:2px;
 }
 
-header h1 {
-  color: #8e3655;
-  font-size: 34px;
-  margin: 8px;
+header p{margin:8px}
+
+.hero{
+ text-align:center;
+ padding:35px 15px;
 }
 
-header p {
-  margin: 8px;
+.hero h2{
+ color:#8e3655;
+ font-size:28px;
 }
 
-.hero {
-  text-align: center;
-  padding: 35px 15px;
-  background: #fff8ef;
+.shop-button{
+ display:inline-block;
+ background:#8e3655;
+ color:white;
+ padding:13px 25px;
+ border-radius:25px;
+ text-decoration:none;
+ margin-top:15px;
+ font-weight:bold;
 }
 
-.hero h2 {
-  color: #8e3655;
-  font-size: 28px;
+.products{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:18px;
+ padding:20px;
+ max-width:1200px;
+ margin:auto;
 }
 
-.hero p {
-  color: #666;
+.card{
+ background:white;
+ border-radius:15px;
+ padding:15px;
+ box-shadow:0 3px 12px #e5d5d8;
+ text-align:center;
 }
 
-.shop-button {
-  display: inline-block;
-  background: #8e3655;
-  color: white;
-  padding: 13px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  margin-top: 15px;
-  font-weight: bold;
+.card img{
+ width:100%;
+ height:230px;
+ object-fit:contain;
+ border-radius:10px;
 }
 
-.products {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-  padding: 20px;
-  max-width: 1200px;
-  margin: auto;
+.card h3{
+ font-size:17px;
+ min-height:40px;
 }
 
-.card {
-  background: white;
-  border-radius: 15px;
-  padding: 15px;
-  box-shadow: 0 3px 12px #e5d5d8;
-  text-align: center;
-  transition: transform 0.2s;
+.price{
+ color:#b33965;
+ font-weight:bold;
+ font-size:20px;
 }
 
-.card:hover {
-  transform: translateY(-5px);
+.order{
+ display:block;
+ background:#25D366;
+ color:white;
+ padding:12px;
+ border-radius:25px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:10px;
 }
 
-.card img {
-  width: 100%;
-  height: 230px;
-  object-fit: contain;
-  border-radius: 10px;
+.order:hover{background:#128C7E}
+
+footer{
+ background:#f5d9df;
+ text-align:center;
+ padding:30px 15px;
+ margin-top:30px;
 }
 
-.card h3 {
-  font-size: 17px;
-  min-height: 40px;
+footer h2{color:#8e3655}
+
+@media(min-width:650px){
+ .products{grid-template-columns:repeat(3,1fr)}
+ .card img{height:280px}
 }
 
-.price {
-  color: #b33965;
-  font-weight: bold;
-  font-size: 20px;
-}
-
-.order {
-  display: block;
-  background: #25D366;
-  color: white;
-  padding: 12px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 10px;
-}
-
-.order:hover {
-  background: #128C7E;
-}
-
-footer {
-  background: #f5d9df;
-  text-align: center;
-  padding: 25px 15px;
-  margin-top: 30px;
-}
-
-footer h2 {
-  color: #8e3655;
-}
-
-@media (min-width: 650px) {
-  .products {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .card img {
-    height: 280px;
-  }
-}
-
-@media (max-width: 380px) {
-  .products {
-    gap: 10px;
-    padding: 10px;
-  }
-
-  .card {
-    padding: 8px;
-  }
-
-  .card img {
-    height: 170px;
-  }
+@media(max-width:380px){
+ .products{gap:10px;padding:10px}
+ .card{padding:8px}
+ .card img{height:170px}
 }
 </style>
 </head>
@@ -164,22 +133,22 @@ footer h2 {
 <body>
 
 <header>
-  <img src="jesha-logo.jpg" alt="JESHA FASHION Logo" class="logo">
-  <h1>JESHA FASHION</h1>
-  <p>Premium Bags & Handbags</p>
-  <p>Beautiful Bags • Best Quality • Stylish Designs</p>
+<img src="jesha-logo.jpg" alt="JESHA FASHION Logo" class="logo">
+<h1>JESHA FASHION</h1>
+<p>Premium Bags & Handbags</p>
+<p>Beautiful Bags • Best Quality • Stylish Designs</p>
 </header>
 
 <section class="hero">
-  <h2>Welcome to JESHA FASHION</h2>
-  <p>Discover Beautiful & Stylish Bags</p>
-  <p>Your Favourite Bags • Premium Style • Best Quality</p>
-  <a class="shop-button" href="#collection">Shop Our Collection</a>
+<h2>Welcome to JESHA FASHION</h2>
+<p>Discover Beautiful & Stylish Bags</p>
+<p>Your Favourite Bags • Premium Style • Best Quality</p>
+<a class="shop-button" href="#collection">Shop Our Collection</a>
 </section>
 
 <section class="hero" id="collection">
-  <h2>Our Bag Collection</h2>
-  <p>Choose Your Favourite Bag & Order on WhatsApp</p>
+<h2>Our Bag Collection</h2>
+<p>Choose Your Favourite Bag & Order on WhatsApp</p>
 </section>
 
 <div class="products">
@@ -192,31 +161,42 @@ footer h2 {
 </div>
 
 <div class="card">
-<img src="Tote%20bag%201.jpg" alt="Tote Bag 1">
+<img src="Tote bag 1.jpg" alt="Tote Bag 1">
 <h3>Tote Bag 1</h3>
 <p class="price">Rs. 1,499</p>
 <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%201">Order on WhatsApp</a>
 </div>
 
 <div class="card">
-<img src="Tote%20bag%205.jpg" alt="Tote Bag 5">
+<img src="Tote bag 5.jpg" alt="Tote Bag 5">
 <h3>Tote Bag 5</h3>
 <p class="price">Rs. 1,499</p>
 <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%205">Order on WhatsApp</a>
 </div>
 
 <div class="card">
-<img src="Tote%20bag%20print%20rehine.jpg" alt="Print Rehine Bag">
+<img src="Tote bag print rehine.jpg" alt="Print Rehine Bag">
 <h3>Print Rehine Bag</h3>
 <p class="price">Rs. 1,999</p>
 <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Bag">Order on WhatsApp</a>
 </div>
 
 <div class="card">
-<img src="Tote%20bag3.jpg" alt="Tote Bag 3">
+<img src="Tote bag3.jpg" alt="Tote Bag 3">
 <h3>Tote Bag 3</h3>
 <p class="price">Rs. 1,499</p>
 <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%203">Order on WhatsApp</a>
 </div>
 
-<
+<div class="card">
+<img src="Tote-bag.jpg" alt="Tote Bag">
+<h3>Tote Bag</h3>
+<p class="price">Rs. 1,499</p>
+<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag">Order on WhatsApp</a>
+</div>
+
+<div class="card">
+<img src="lip shape bag jpg" alt="Lip Shape Bag">
+<h3>Lip Shape Bag</h3>
+<p class="price">Rs. 1,499</p>
+<a class="order" href="https://wa.
