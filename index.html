@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>JESHA FASHION | Premium Bags</title>
+<title>JESHA FASHION | Premium Bags & Handbags</title>
+
+<meta name="description" content="Discover beautiful and stylish premium bags at JESHA FASHION. Order your favourite handbag on WhatsApp.">
 
 <style>
 * {
@@ -14,92 +16,136 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #fff8ef;
+  background: #fff8f3;
   color: #333;
 }
 
+/* HEADER */
 header {
-  background: linear-gradient(135deg, #f5d9df, #ffeedd);
+  background: linear-gradient(135deg, #f4d6df, #fff0df);
   text-align: center;
-  padding: 30px 15px;
+  padding: 35px 15px;
+}
+
+.logo {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 12px;
 }
 
 header h1 {
-  color: #8e3655;
-  font-size: 34px;
-  margin: 5px;
+  color: #873752;
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin: 8px 0;
 }
 
 header p {
   margin: 8px;
+  color: #69414e;
 }
 
+/* HERO */
 .hero {
   text-align: center;
-  padding: 20px 10px;
+  padding: 30px 15px 20px;
 }
 
 .hero h2 {
-  color: #8e3655;
+  color: #873752;
+  font-size: 28px;
+  margin-bottom: 10px;
 }
 
+.hero p {
+  color: #666;
+}
+
+/* PRODUCTS */
 .products {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  padding: 15px;
+  gap: 20px;
+  padding: 20px;
   max-width: 1200px;
   margin: auto;
 }
 
 .card {
   background: white;
-  border-radius: 12px;
-  padding: 12px;
-  box-shadow: 0 2px 8px #ddd;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 5px 18px rgba(130, 60, 80, 0.10);
   text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(130, 60, 80, 0.18);
 }
 
 .card img {
   width: 100%;
-  height: 230px;
+  height: 240px;
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: 10px;
+  background: #fffaf7;
 }
 
 .card h3 {
   font-size: 17px;
+  color: #54313f;
   min-height: 40px;
+  margin: 15px 0 8px;
 }
 
 .price {
-  color: #b33965;
+  color: #a52e59;
   font-weight: bold;
-  font-size: 20px;
+  font-size: 22px;
+  margin: 12px 0;
 }
 
+/* WHATSAPP BUTTON */
 .order {
   display: block;
   background: #25D366;
   color: white;
-  padding: 12px;
-  border-radius: 8px;
+  padding: 13px 10px;
+  border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
-  margin-top: 10px;
+  margin-top: 12px;
+  transition: 0.3s;
 }
 
 .order:hover {
   background: #128C7E;
 }
 
+/* FOOTER */
 footer {
-  background: #f5d9df;
+  background: linear-gradient(135deg, #f4d6df, #fff0df);
   text-align: center;
-  padding: 25px;
-  margin-top: 25px;
+  padding: 30px 15px;
+  margin-top: 35px;
+  color: #69384c;
 }
 
+footer h2 {
+  color: #873752;
+}
+
+footer a {
+  color: #873752;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* DESKTOP */
 @media (min-width: 650px) {
   .products {
     grid-template-columns: repeat(3, 1fr);
@@ -109,82 +155,76 @@ footer {
     height: 280px;
   }
 }
-.logo { width: 150px;
-  height: 150px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto 10px;
+
+/* MOBILE */
+@media (max-width: 400px) {
+  .products {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card img {
+    height: 180px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
 }
+</style>
 </head>
-  
 
 <body>
 
 <header>
   <img src="jesha-logo.jpg" alt="JESHA FASHION Logo" class="logo">
-<h1>JESHA FASHION</h1>
+  <h1>JESHA FASHION</h1>
   <p>Premium Bags & Handbags</p>
   <p>Beautiful Bags • Best Quality • Stylish Designs</p>
 </header>
 
 <div class="hero">
   <h2>Our Bag Collection</h2>
-  <p>Choose Your Favourite Bag & Order on WhatsApp</p>
+  <p>Discover Your Favourite Style & Order on WhatsApp</p>
 </div>
 
 <div class="products">
 
-<div class="card">
-<img src="Print-rehine-tote-bag.jpg" alt="Print Rehine Tote Bag">
-<h3>Print Rehine Tote Bag</h3>
-<p class="price">Rs. 1,999</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Tote%20Bag">Order on WhatsApp</a>
-</div>
+  <div class="card">
+    <img src="Print-rehine-tote-bag.jpg" alt="Print Rehine Tote Bag">
+    <h3>Print Rehine Tote Bag</h3>
+    <p class="price">Rs. 1,999</p>
+    <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Tote%20Bag">Order on WhatsApp</a>
+  </div>
 
-<div class="card">
-<img src="Tote%20bag%201.jpg" alt="Tote Bag 1">
-<h3>Tote Bag 1</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%201">Order on WhatsApp</a>
-</div>
+  <div class="card">
+    <img src="Tote%20bag%201.jpg" alt="Tote Bag 1">
+    <h3>Tote Bag 1</h3>
+    <p class="price">Rs. 1,499</p>
+    <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%201">Order on WhatsApp</a>
+  </div>
 
-<div class="card">
-<img src="Tote%20bag%205.jpg" alt="Tote Bag 5">
-<h3>Tote Bag 5</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%205">Order on WhatsApp</a>
-</div>
+  <div class="card">
+    <img src="Tote%20bag%205.jpg" alt="Tote Bag 5">
+    <h3>Tote Bag 5</h3>
+    <p class="price">Rs. 1,499</p>
+    <a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%205">Order on WhatsApp</a>
+  </div>
 
-<div class="card">
-<img src="Tote%20bag%20print%20rehine.jpg" alt="Print Rehine Bag">
-<h3>Print Rehine Bag</h3>
-<p class="price">Rs. 1,999</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Bag">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="Tote%20bag3.jpg" alt="Tote Bag 3">
-<h3>Tote Bag 3</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%203">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="Tote-bag.jpg" alt="Tote Bag">
-<h3>Tote Bag</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="lip%20shape%20bag%20jpg.jpeg" alt="Lip Shape Bag">
-<h3>Lip Shape Bag</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Lip%20Shape%20Bag">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="site%20bag.jpeg" alt="Stylish Site Bag">
-<h3>Stylish Site Bag</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Stylish%20Site%20Bag">Order on WhatsApp</…
+  <div class="card">
+    <img src="Tote%20bag%20print%20rehine.jpg" alt="Print Rehine Bag">
+    <h3>Print Rehine Bag</h3>
+    <p class="price">Rs. 1,999</p>
+    <a class="orde
