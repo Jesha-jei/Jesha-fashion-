@@ -5,311 +5,202 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>JESHA FASHION | Premium Bags</title>
-<meta name="description" content="JESHA FASHION - Shop beautiful ladies handbags, tote bags and premium fashion bags. Quality bags at affordable prices. Order via WhatsApp in Sri Lanka.">
 
-<meta name="keywords" content="Jesha Fashion, ladies handbags, tote bags, fashion bags Sri Lanka, premium bags">
-
+<meta name="description" content="JESHA FASHION - Premium ladies handbags, tote bags and fashion bags in Sri Lanka. Order through WhatsApp.">
+<meta name="keywords" content="Jesha Fashion, ladies handbags, tote bags, fashion bags Sri Lanka">
 <meta name="author" content="JESHA FASHION">
-
 <meta name="robots" content="index, follow">
+
 <style>
-*{box-sizing:border-box}
-
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#fff8ef;
- color:#333;
+* {
+  box-sizing: border-box;
 }
 
-header{
- background:linear-gradient(135deg,#f5d9df,#ffeedd);
- text-align:center;
- padding:35px 15px;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8ef;
+  color: #333;
 }
 
-.logo{
- width:130px;
- height:130px;
- object-fit:contain;
- display:block;
- margin:0 auto 12px;
+header {
+  background: linear-gradient(135deg,#f5d9df,#ffeedd);
+  text-align: center;
+  padding: 35px 15px;
 }
 
-header h1{
- color:#8e3655;
- font-size:34px;
- margin:8px;
- letter-spacing:2px;
+.logo {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
 }
 
-header p{margin:8px}
-
-.hero{
- text-align:center;
- padding:35px 15px;
-}
-
-.hero h2{
- color:#8e3655;
- font-size:28px;
-}
-
-.shop-button{
- display:inline-block;
- background:#8e3655;
- color:white;
- padding:13px 25px;
- border-radius:25px;
- text-decoration:none;
- margin-top:15px;
- font-weight:bold;
-}
-
-.products{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:18px;
- padding:20px;
- max-width:1200px;
- margin:auto;
-}
-
-.card{
- background:white;
- border-radius:15px;
- padding:15px;
- box-shadow:0 3px 12px #e5d5d8;
- text-align:center;
-}
-
-.card img{
- width:100%;
- height:230px;
- object-fit:contain;
- border-radius:10px;
-}
-
-.card h3{
- font-size:17px;
- min-height:40px;
-}
-
-.price{
- color:#b33965;
- font-weight:bold;
- font-size:20px;
-}
-
-.order{
- display:block;
- background:#25D366;
- color:white;
- padding:12px;
- border-radius:25px;
- text-decoration:none;
- font-weight:bold;
- margin-top:10px;
-}
-
-.order:hover{background:#128C7E}
-
-footer{
- background:#f5d9df;
- text-align:center;
- padding:30px 15px;
- margin-top:30px;
-}
-
-footer h2{color:#8e3655}
-
-@media(min-width:650px){
- .products{grid-template-columns:repeat(3,1fr)}
- .card img{height:280px}
-}
-
-@media(max-width:380px){
- .products{gap:10px;padding:10px}
- .card{padding:8px}
- .card img{height:170px}
-/* SHOPPING CART */
-
-.cart-box {
-  max-width: 900px;
-  margin: 25px auto;
-  padding: 20px;
-  background: white;
-  border: 2px solid #c69b55;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px #e8d6dc;
-}
-
-.cart-box h2 {
+header h1 {
   color: #8e3655;
+  font-size: 34px;
+  letter-spacing: 2px;
+}
+
+.hero {
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.hero h2 {
+  color: #8e3655;
+}
+
+.shop-button {
+  display: inline-block;
+  background: #8e3655;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 3px 12px #e5d5d8;
   text-align: center;
 }
 
-.cart-item {
+.card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 17px;
+  min-height: 40px;
+}
+
+.price {
+  color: #b33965;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.add-cart, .checkout {
+  width: 100%;
+  border: none;
+  background: #25D366;
+  color: white;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.add-cart:hover, .checkout:hover {
+  background: #128C7E;
+}
+
+.cart-box {
+  background: white;
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 20px;
+  border: 2px solid #c69b55;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px #ddd;
+}
+
+.cart-box h2 {
+  text-align: center;
+  color: #8e3655;
+}
+
+.cart-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
   padding: 12px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
 }
 
-.cart-buttons button,
-.add-cart {
+.cart-row button {
   border: none;
   background: #8e3655;
   color: white;
-  padding: 10px 14px;
-  border-radius: 20px;
+  padding: 7px 12px;
+  border-radius: 7px;
   cursor: pointer;
-  margin: 4px;
+  margin: 3px;
 }
 
-.add-cart {
-  background: #c69b55;
-  width: 100%;
-  font-weight: bold;
+.cart-row .remove {
+  background: #e53935;
 }
 
 .cart-total {
   text-align: right;
-  color: #8e3655;
-  font-size: 22px;
+  color: #b33965;
+  font-size: 23px;
   font-weight: bold;
-  margin-top: 15px;
+  margin-top: 20px;
 }
 
-.checkout {
-  display: block;
-  background: #25D366;
-  color: white;
+footer {
+  background: #f5d9df;
   text-align: center;
-  padding: 14px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 15px;
+  padding: 30px 15px;
+  margin-top: 30px;
+}
+
+footer h2 {
+  color: #8e3655;
+}
+
+@media(min-width:650px) {
+  .products {
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .card img {
+    height: 280px;
+  }
+}
+
+@media(max-width:380px) {
+  .products {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .card {
+    padding: 8px;
+  }
+
+  .card img {
+    height: 170px;
+  }
 }
 </style>
 </head>
-<script>
-let cart = [];
 
-const products = document.querySelectorAll(".card");
-
-// Shopping Cart section
-const cartBox = document.createElement("div");
-cartBox.className = "cart-box";
-cartBox.innerHTML = `
-  <h2>🛒 My Shopping Cart</h2>
-  <div id="cart-items">Your cart is empty</div>
-  <div class="cart-total" id="cart-total">
-    Total: Rs. 0
-  </div>
-  <a href="#" class="checkout" id="checkout">
-    Order on WhatsApp
-  </a>
-`;
-
-document.querySelector(".products")
-  .before(cartBox);
-
-// Add Cart buttons automatically
-products.forEach((card, index) => {
-  const name = card.querySelector("h3").textContent;
-  const priceText = card.querySelector(".price").textContent;
-  const price = Number(priceText.replace(/[^0-9.]/g, ""));
-
-  const button = document.createElement("button");
-  button.className = "add-cart";
-  button.textContent = "🛒 Add to Cart";
-
-  button.onclick = () => {
-    const existing = cart.find(item => item.name === name);
-
-    if (existing) {
-      existing.qty++;
-    } else {
-      cart.push({name, price, qty: 1});
-    }
-
-    renderCart();
-  };
-
-  card.appendChild(button);
-});
-
-function renderCart() {
-  const items = document.getElementById("cart-items");
-  const totalBox = document.getElementById("cart-total");
-
-  items.innerHTML = "";
-
-  let total = 0;
-
-  if (cart.length === 0) {
-    items.textContent = "Your cart is empty";
-  }
-
-  cart.forEach((item, index) => {
-    total += item.price * item.qty;
-
-    const row = document.createElement("div");
-    row.className = "cart-item";
-
-    const name = document.createElement("span");
-    name.textContent =
-      item.name + " - Rs. " + item.price + " x " + item.qty;
-
-    const controls = document.createElement("div");
-    controls.className = "cart-buttons";
-
-    const minus = document.createElement("button");
-    minus.textContent = "-";
-    minus.onclick = () => {
-      item.qty--;
-      if (item.qty <= 0) cart.splice(index, 1);
-      renderCart();
-    };
-
-    const plus = document.createElement("button");
-    plus.textContent = "+";
-    plus.onclick = () => {
-      item.qty++;
-      renderCart();
-    };
-
-    controls.append(minus, plus);
-    row.append(name, controls);
-    items.appendChild(row);
-  });
-
-  totalBox.textContent = "Total: Rs. " + total.toLocaleString();
-
-  const message = cart.map(item =>
-    item.name + " x " + item.qty +
-    " = Rs. " + (item.price * item.qty)
-  ).join("\n");
-
-  const checkout = document.getElementById("checkout");
-
-  checkout.href = cart.length
-    ? "https://wa.me/94772216826?text=" +
-      encodeURIComponent(
-        "Hello JESHA FASHION!\nMy Order:\n" +
-        message + "\nTotal: Rs. " + total
-      )
-    : "#";
-}
-</script>
 <body>
 
 <header>
 <img src="jesha-logo.jpg" alt="JESHA FASHION Logo" class="logo">
+
 <h1>JESHA FASHION</h1>
 <p>Premium Bags & Handbags</p>
 <p>Beautiful Bags • Best Quality • Stylish Designs</p>
@@ -318,13 +209,12 @@ function renderCart() {
 <section class="hero">
 <h2>Welcome to JESHA FASHION</h2>
 <p>Discover Beautiful & Stylish Bags</p>
-<p>Your Favourite Bags • Premium Style • Best Quality</p>
 <a class="shop-button" href="#collection">Shop Our Collection</a>
 </section>
 
 <section class="hero" id="collection">
 <h2>Our Bag Collection</h2>
-<p>Choose Your Favourite Bag & Order on WhatsApp</p>
+<p>Choose Your Favourite Bag</p>
 </section>
 
 <div class="products">
@@ -333,284 +223,21 @@ function renderCart() {
 <img src="Print-rehine-tote-bag.jpg" alt="Print Rehine Tote Bag">
 <h3>Print Rehine Tote Bag</h3>
 <p class="price">Rs. 1,999</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Tote%20Bag">Order on WhatsApp</a>
 </div>
 
 <div class="card">
 <img src="Tote bag 1.jpg" alt="Tote Bag 1">
 <h3>Tote Bag 1</h3>
 <p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%201">Order on WhatsApp</a>
 </div>
 
 <div class="card">
 <img src="Tote bag 5.jpg" alt="Tote Bag 5">
 <h3>Tote Bag 5</h3>
 <p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%205">Order on WhatsApp</a>
 </div>
 
 <div class="card">
-<img src="Tote bag print rehine.jpg" alt="Jesha Fashion Print Rehine Tote Handbag Sri Lanka">
+<img src="Tote bag print rehine.jpg" alt="Print Rehine Bag">
 <h3>Print Rehine Bag</h3>
-<p class="price">Rs. 1,999</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Print%20Rehine%20Bag">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="Tote bag3.jpg" alt="Jesha Fashion Tote Bag Sri Lanka">
-<h3>Tote Bag 3</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag%203">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="Tote-bag.jpg" alt="Jesha Fashion Premium Tote Handbag Sri Lanka">
-<h3>Tote Bag</h3>
-<p class="price">Rs. 1,499</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20Tote%20Bag">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="lip shape bag jpg" alt="Lip Shape Bag">
-<h3>Lip Shape Bag</h3>
-<p class="price">Rs. 2800</p>
-<a class="order" href="https://wa.<div class="card">
-<img src="school bag.jpg" alt="School Bag 1">
-<h3>School Bag 1</h3>
-<p class="price">Rs. 1,990</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20School%20Bag%201">Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="school1bag.jpg" alt="School Bag 2">
-<h3>School Bag 2</h3>
-<p class="price">Rs. 1,990</p>
-<a class="order" href="https://wa.me/94772216826?text=I%20want%20to%20order%20School%20Bag%202">Order on WhatsApp</a>
-</div>
-<div class="card">
-<img src="printed-pouch.jpg" alt="Printed Pouch">
-<h3>Printed Pouch</h3>
-<p class="price">Rs. 450</p>
-<a class="order" href="https://wa.me/94772216826?text=Printed%20Pouch">
-Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="normal-pouch.jpg" alt="Normal Pouch">
-<h3>Normal Pouch</h3>
-<p class="price">Rs. 450</p>
-<a class="order" href="https://wa.me/94772216826?text=Normal%20Pouch">
-Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="printed-bags.jpg" alt="Printed Bags">
-<h3>Printed Bags</h3>
-<p class="price">Rs. 800</p>
-<a class="order" href="https://wa.me/94772216826?text=Printed%20Bags">
-Order on WhatsApp</a>
-</div>
-
-<div class="card">
-<img src="mother-bags.jpg" alt="Mother Bags">
-<h3>Mother Bags</h3>
-<p class="price">Rs. 2,200</p>
-<a class="order" href="https://wa.me/94772216826?text=Mother%20Bags">
-Order on WhatsApp</a>
-</div>
-<style>
-.add-cart, .checkout {
-  width:100%;
-  padding:12px;
-  margin-top:10px;
-  border:0;
-  border-radius:25px;
-  background:#16b34a;
-  color:white;
-  font-weight:bold;
-  cursor:pointer;
-}
-
-.cart-box {
-  background:white;
-  padding:20px;
-  margin:25px auto;
-  max-width:650px;
-  border-radius:15px;
-  box-shadow:0 3px 15px #ccc;
-}
-
-.cart-row {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
-  padding:12px 0;
-  border-bottom:1px solid #ddd;
-  flex-wrap:wrap;
-}
-
-.cart-row button {
-  padding:6px 12px;
-  border:0;
-  border-radius:6px;
-  background:#16b34a;
-  color:white;
-  cursor:pointer;
-}
-
-.remove {
-  background:#e53935 !important;
-}
-
-.cart-total {
-  color:#b52d52;
-  font-size:21px;
-  font-weight:bold;
-  margin-top:15px;
-}
-</style>
-
-<div class="cart-box" id="cartBox">
-  <h2>🛒 JESHA FASHION Shopping Cart</h2>
-  <p id="cartCount">Cart Items: 0</p>
-  <div id="cartItems">Your Cart is Empty</div>
-  <div class="cart-total" id="cartTotal">
-    Total: Rs. 0
-  </div>
-  <button class="checkout" onclick="checkout()">
-    Order on WhatsApp
-  </button>
-</div>
-
-<script>
-let cart = [];
-
-document.querySelectorAll(".card").forEach(card => {
-  const name = card.querySelector("h3")?.textContent.trim();
-  const priceText = card.querySelector(".price")?.textContent || "";
-  const price = Number(priceText.replace(/[^0-9]/g,""));
-
-  if (!name || !price) return;
-
-  // Remove direct WhatsApp order button
-  card.querySelectorAll("a.order").forEach(a => a.remove());
-
-  const btn = document.createElement("button");
-  btn.className = "add-cart";
-  btn.textContent = "🛒 Add to Cart";
-
-  btn.onclick = () => {
-    let item = cart.find(x => x.name === name);
-
-    if (item) {
-      item.qty++;
-    } else {
-      cart.push({
-        name: name,
-        price: price,
-        qty: 1
-      });
-    }
-
-    showCart();
-    document.getElementById("cartBox")
-      .scrollIntoView({behavior:"smooth"});
-  };
-
-  card.appendChild(btn);
-});
-
-function showCart() {
-  const list = document.getElementById("cartItems");
-  list.innerHTML = "";
-
-  let total = 0;
-  let count = 0;
-
-  if (cart.length === 0) {
-    list.textContent = "Your Cart is Empty";
-  }
-
-  cart.forEach((item,index) => {
-    total += item.price * item.qty;
-    count += item.qty;
-
-    const row = document.createElement("div");
-    row.className = "cart-row";
-
-    const title = document.createElement("span");
-    title.textContent = item.name +
-      " - Rs. " + item.price.toLocaleString();
-
-    const controls = document.createElement("span");
-
-    const minus = document.createElement("button");
-    minus.textContent = "−";
-    minus.onclick = () => {
-      item.qty--;
-      if (item.qty <= 0) cart.splice(index,1);
-      showCart();
-    };
-
-    const quantity = document.createElement("span");
-    quantity.textContent = " " + item.qty + " ";
-
-    const plus = document.createElement("button");
-    plus.textContent = "+";
-    plus.onclick = () => {
-      item.qty++;
-      showCart();
-    };
-
-    const remove = document.createElement("button");
-    remove.textContent = "Remove";
-    remove.className = "remove";
-    remove.onclick = () => {
-      cart.splice(index,1);
-      showCart();
-    };
-
-    controls.append(minus,quantity,plus,remove);
-    row.append(title,controls);
-    list.appendChild(row);
-  });
-
-  document.getElementById("cartCount").textContent =
-    "Cart Items: " + count;
-
-  document.getElementById("cartTotal").textContent =
-    "Total: Rs. " + total.toLocaleString();
-}
-
-function checkout() {
-  if (cart.length === 0) {
-    alert("Please add products to your cart!");
-    return;
-  }
-
-  let total = cart.reduce(
-    (sum,item) => sum + item.price * item.qty, 0
-  );
-
-  let message = "JESHA FASHION ORDER\n\n";
-
-  cart.forEach(item => {
-    message += item.name +
-      " x " + item.qty +
-      " = Rs. " +
-      (item.price * item.qty) + "\n";
-  });
-
-  message += "\nTotal: Rs. " + total;
-
-  const url = "https://wa.me/94772216826?text=" +
-    encodeURIComponent(message);
-
-  window.open(url, "_blank");
-}
-
-showCart();
-</script>
-</html>
+<p class="price">R
