@@ -132,10 +132,180 @@ footer h2{color:#8e3655}
  .products{gap:10px;padding:10px}
  .card{padding:8px}
  .card img{height:170px}
+/* SHOPPING CART */
+
+.cart-box {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 20px;
+  background: white;
+  border: 2px solid #c69b55;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #e8d6dc;
+}
+
+.cart-box h2 {
+  color: #8e3655;
+  text-align: center;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-buttons button,
+.add-cart {
+  border: none;
+  background: #8e3655;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 4px;
+}
+
+.add-cart {
+  background: #c69b55;
+  width: 100%;
+  font-weight: bold;
+}
+
+.cart-total {
+  text-align: right;
+  color: #8e3655;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.checkout {
+  display: block;
+  background: #25D366;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
 }
 </style>
 </head>
+<script>
+let cart = [];
 
+const products = document.querySelectorAll(".card");
+
+// Shopping Cart section
+const cartBox = document.createElement("div");
+cartBox.className = "cart-box";
+cartBox.innerHTML = `
+  <h2>🛒 My Shopping Cart</h2>
+  <div id="cart-items">Your cart is empty</div>
+  <div class="cart-total" id="cart-total">
+    Total: Rs. 0
+  </div>
+  <a href="#" class="checkout" id="checkout">
+    Order on WhatsApp
+  </a>
+`;
+
+document.querySelector(".products")
+  .before(cartBox);
+
+// Add Cart buttons automatically
+products.forEach((card, index) => {
+  const name = card.querySelector("h3").textContent;
+  const priceText = card.querySelector(".price").textContent;
+  const price = Number(priceText.replace(/[^0-9.]/g, ""));
+
+  const button = document.createElement("button");
+  button.className = "add-cart";
+  button.textContent = "🛒 Add to Cart";
+
+  button.onclick = () => {
+    const existing = cart.find(item => item.name === name);
+
+    if (existing) {
+      existing.qty++;
+    } else {
+      cart.push({name, price, qty: 1});
+    }
+
+    renderCart();
+  };
+
+  card.appendChild(button);
+});
+
+function renderCart() {
+  const items = document.getElementById("cart-items");
+  const totalBox = document.getElementById("cart-total");
+
+  items.innerHTML = "";
+
+  let total = 0;
+
+  if (cart.length === 0) {
+    items.textContent = "Your cart is empty";
+  }
+
+  cart.forEach((item, index) => {
+    total += item.price * item.qty;
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    const name = document.createElement("span");
+    name.textContent =
+      item.name + " - Rs. " + item.price + " x " + item.qty;
+
+    const controls = document.createElement("div");
+    controls.className = "cart-buttons";
+
+    const minus = document.createElement("button");
+    minus.textContent = "-";
+    minus.onclick = () => {
+      item.qty--;
+      if (item.qty <= 0) cart.splice(index, 1);
+      renderCart();
+    };
+
+    const plus = document.createElement("button");
+    plus.textContent = "+";
+    plus.onclick = () => {
+      item.qty++;
+      renderCart();
+    };
+
+    controls.append(minus, plus);
+    row.append(name, controls);
+    items.appendChild(row);
+  });
+
+  totalBox.textContent = "Total: Rs. " + total.toLocaleString();
+
+  const message = cart.map(item =>
+    item.name + " x " + item.qty +
+    " = Rs. " + (item.price * item.qty)
+  ).join("\n");
+
+  const checkout = document.getElementById("checkout");
+
+  checkout.href = cart.length
+    ? "https://wa.me/94772216826?text=" +
+      encodeURIComponent(
+        "Hello JESHA FASHION!\nMy Order:\n" +
+        message + "\nTotal: Rs. " + total
+      )
+    : "#";
+}
+</script>
 <body>
 
 <header>
