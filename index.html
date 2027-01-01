@@ -419,66 +419,143 @@ Order on WhatsApp</a>
 <a class="order" href="https://wa.me/94772216826?text=Mother%20Bags">
 Order on WhatsApp</a>
 </div>
+<style>
+.add-cart, .checkout {
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:0;
+  border-radius:25px;
+  background:#16b34a;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.cart-box {
+  background:white;
+  padding:20px;
+  margin:25px auto;
+  max-width:650px;
+  border-radius:15px;
+  box-shadow:0 3px 15px #ccc;
+}
+
+.cart-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  padding:12px 0;
+  border-bottom:1px solid #ddd;
+  flex-wrap:wrap;
+}
+
+.cart-row button {
+  padding:6px 12px;
+  border:0;
+  border-radius:6px;
+  background:#16b34a;
+  color:white;
+  cursor:pointer;
+}
+
+.remove {
+  background:#e53935 !important;
+}
+
+.cart-total {
+  color:#b52d52;
+  font-size:21px;
+  font-weight:bold;
+  margin-top:15px;
+}
+</style>
+
+<div class="cart-box" id="cartBox">
+  <h2>🛒 JESHA FASHION Shopping Cart</h2>
+  <p id="cartCount">Cart Items: 0</p>
+  <div id="cartItems">Your Cart is Empty</div>
+  <div class="cart-total" id="cartTotal">
+    Total: Rs. 0
+  </div>
+  <button class="checkout" onclick="checkout()">
+    Order on WhatsApp
+  </button>
+</div>
+
 <script>
 let cart = [];
 
 document.querySelectorAll(".card").forEach(card => {
-  const name = card.querySelector("h3").textContent;
-  const price = Number(
-    card.querySelector(".price").textContent.replace(/[^0-9]/g, "")
-  );
+  const name = card.querySelector("h3")?.textContent.trim();
+  const priceText = card.querySelector(".price")?.textContent || "";
+  const price = Number(priceText.replace(/[^0-9]/g,""));
 
-  const button = document.createElement("button");
-  button.className = "add-cart";
-  button.textContent = "🛒 Add to Cart";
+  if (!name || !price) return;
 
-  button.onclick = function() {
-    let item = cart.find(p => p.name === name);
+  // Remove direct WhatsApp order button
+  card.querySelectorAll("a.order").forEach(a => a.remove());
+
+  const btn = document.createElement("button");
+  btn.className = "add-cart";
+  btn.textContent = "🛒 Add to Cart";
+
+  btn.onclick = () => {
+    let item = cart.find(x => x.name === name);
 
     if (item) {
       item.qty++;
     } else {
-      cart.push({name, price, qty: 1});
+      cart.push({
+        name: name,
+        price: price,
+        qty: 1
+      });
     }
 
     showCart();
+    document.getElementById("cartBox")
+      .scrollIntoView({behavior:"smooth"});
   };
 
-  card.appendChild(button);
+  card.appendChild(btn);
 });
 
-const cartBox = document.createElement("div");
-cartBox.className = "cart-box";
-cartBox.innerHTML = `
-  <h2>🛒 JESHA Shopping Cart</h2>
-  <div id="cart-items">Your Cart is Empty</div>
-  <h3 id="cart-total">Total: Rs. 0</h3>
-  <a class="checkout" id="checkout" href="#">
-    Order on WhatsApp
-  </a>
-`;
-
-document.querySelector(".products").before(cartBox);
-
 function showCart() {
-  const list = document.getElementById("cart-items");
+  const list = document.getElementById("cartItems");
   list.innerHTML = "";
+
   let total = 0;
+  let count = 0;
 
-  cart.forEach((item, index) => {
+  if (cart.length === 0) {
+    list.textContent = "Your Cart is Empty";
+  }
+
+  cart.forEach((item,index) => {
     total += item.price * item.qty;
+    count += item.qty;
 
-    const row = document.createElement("p");
-    row.textContent = item.name + " - Rs. " +
-      item.price + " x " + item.qty + " ";
+    const row = document.createElement("div");
+    row.className = "cart-row";
+
+    const title = document.createElement("span");
+    title.textContent = item.name +
+      " - Rs. " + item.price.toLocaleString();
+
+    const controls = document.createElement("span");
 
     const minus = document.createElement("button");
-    minus.textContent = "-";
+    minus.textContent = "−";
     minus.onclick = () => {
       item.qty--;
-      if (item.qty <= 0) cart.splice(index, 1);
+      if (item.qty <= 0) cart.splice(index,1);
       showCart();
     };
+
+    const quantity = document.createElement("span");
+    quantity.textContent = " " + item.qty + " ";
 
     const plus = document.createElement("button");
     plus.textContent = "+";
@@ -487,25 +564,53 @@ function showCart() {
       showCart();
     };
 
-    row.append(minus, plus);
+    const remove = document.createElement("button");
+    remove.textContent = "Remove";
+    remove.className = "remove";
+    remove.onclick = () => {
+      cart.splice(index,1);
+      showCart();
+    };
+
+    controls.append(minus,quantity,plus,remove);
+    row.append(title,controls);
     list.appendChild(row);
   });
 
+  document.getElementById("cartCount").textContent =
+    "Cart Items: " + count;
+
+  document.getElementById("cartTotal").textContent =
+    "Total: Rs. " + total.toLocaleString();
+}
+
+function checkout() {
   if (cart.length === 0) {
-    list.textContent = "Your Cart is Empty";
+    alert("Please add products to your cart!");
+    return;
   }
 
-  document.getElementById("cart-total").textContent =
-    "Total: Rs. " + total.toLocaleString();
+  let total = cart.reduce(
+    (sum,item) => sum + item.price * item.qty, 0
+  );
 
-  document.getElementById("checkout").href = cart.length
-    ? "https://wa.me/94772216826?text=" +
-      encodeURIComponent(
-        "JESHA FASHION Order:\n" +
-        cart.map(i => i.name + " x " + i.qty).join("\n") +
-        "\nTotal: Rs. " + total
-      )
-    : "#";
+  let message = "JESHA FASHION ORDER\n\n";
+
+  cart.forEach(item => {
+    message += item.name +
+      " x " + item.qty +
+      " = Rs. " +
+      (item.price * item.qty) + "\n";
+  });
+
+  message += "\nTotal: Rs. " + total;
+
+  const url = "https://wa.me/94772216826?text=" +
+    encodeURIComponent(message);
+
+  window.open(url, "_blank");
 }
-</script></body>
+
+showCart();
+</script>
 </html>
