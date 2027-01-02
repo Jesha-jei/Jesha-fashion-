@@ -5,35 +5,53 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>JESHA FASHION | Premium Bags</title>
-<meta name="description" content="JESHA FASHION - Premium ladies handbags and tote bags in Sri Lanka. Order through WhatsApp.">
+<meta name="description" content="Shop premium handbags, tote bags and stylish fashion bags at JESHA FASHION Sri Lanka.">
 
 <style>
 *{box-sizing:border-box}
+
 body{
  margin:0;
  font-family:Arial,sans-serif;
  background:#fff8ef;
  color:#333;
 }
+
 header{
  background:linear-gradient(135deg,#f5d9df,#ffeedd);
  text-align:center;
  padding:30px 15px;
 }
+
 .logo{
- width:130px;height:130px;
+ width:130px;
+ height:130px;
  object-fit:contain;
 }
-header h1{color:#8e3655;letter-spacing:2px}
-.hero{text-align:center;padding:25px 10px}
+
+header h1{
+ color:#8e3655;
+ letter-spacing:2px;
+ font-size:34px;
+}
+
+.hero{
+ text-align:center;
+ padding:25px 10px;
+}
+
 .hero h2{color:#8e3655}
+
 .shop-button{
  display:inline-block;
- background:#8e3655;color:white;
+ background:#8e3655;
+ color:white;
  padding:13px 25px;
  border-radius:25px;
  text-decoration:none;
+ font-weight:bold;
 }
+
 .products{
  display:grid;
  grid-template-columns:repeat(2,1fr);
@@ -42,6 +60,7 @@ header h1{color:#8e3655;letter-spacing:2px}
  max-width:1200px;
  margin:auto;
 }
+
 .card{
  background:white;
  border-radius:15px;
@@ -49,21 +68,27 @@ header h1{color:#8e3655;letter-spacing:2px}
  text-align:center;
  box-shadow:0 3px 12px #e5d5d8;
 }
+
 .card img{
- width:100%;height:220px;
+ width:100%;
+ height:220px;
  object-fit:contain;
  border-radius:10px;
 }
+
 .card h3{font-size:17px}
+
 .price{
  color:#b33965;
  font-size:20px;
  font-weight:bold;
 }
+
 button{
  cursor:pointer;
  border:none;
 }
+
 .add-cart,.checkout{
  width:100%;
  background:#25D366;
@@ -73,7 +98,11 @@ button{
  font-weight:bold;
  margin-top:10px;
 }
-.add-cart:hover,.checkout:hover{background:#128C7E}
+
+.add-cart:hover,.checkout:hover{
+ background:#128C7E;
+}
+
 .cart-box{
  background:white;
  max-width:800px;
@@ -83,7 +112,12 @@ button{
  border-radius:15px;
  box-shadow:0 3px 15px #ddd;
 }
-.cart-box h2{text-align:center;color:#8e3655}
+
+.cart-box h2{
+ text-align:center;
+ color:#8e3655;
+}
+
 .cart-row{
  display:flex;
  justify-content:space-between;
@@ -93,12 +127,19 @@ button{
  border-bottom:1px solid #ddd;
  flex-wrap:wrap;
 }
+
 .cart-row button{
- background:#8e3655;color:white;
+ background:#8e3655;
+ color:white;
  padding:7px 12px;
  border-radius:7px;
+ margin:3px;
 }
-.cart-row .remove{background:#e53935}
+
+.cart-row .remove{
+ background:#e53935;
+}
+
 .cart-total{
  text-align:right;
  color:#b33965;
@@ -106,22 +147,26 @@ button{
  font-weight:bold;
  margin-top:20px;
 }
+
 footer{
  background:#f5d9df;
  text-align:center;
  padding:30px 15px;
  margin-top:30px;
 }
+
 footer h2{color:#8e3655}
 
 @media(min-width:650px){
  .products{grid-template-columns:repeat(3,1fr)}
  .card img{height:280px}
 }
+
 @media(max-width:380px){
  .products{gap:10px;padding:10px}
  .card{padding:8px}
  .card img{height:160px}
+ .cart-box{margin:15px 10px}
 }
 </style>
 </head>
@@ -148,8 +193,9 @@ footer h2{color:#8e3655}
 
 <div class="products" id="products"></div>
 
-<section class="cart-box">
+<section class="cart-box" id="cartBox">
 <h2>🛒 JESHA FASHION Shopping Cart</h2>
+<p id="cartCount">Cart Items: 0</p>
 <div id="cartItems">Your Cart is Empty</div>
 <div class="cart-total" id="total">Total: Rs. 0</div>
 <button class="checkout" onclick="orderWhatsApp()">
@@ -165,43 +211,16 @@ Order on WhatsApp
 </footer>
 
 <script>
-const phone = "94772216826";
 
-const products = [
- {
-  name:"Print Rehine Tote Bag",
-  price:1999,
-  image:"Print-rehine-tote-bag.jpg"
- },
- {
-  name:"Tote Bag 1",
-  price:1499,
-  image:"Tote bag 1.jpg"
- },
- {
-  name:"Tote Bag 5",
-  price:1499,
-  image:"Tote bag 5.jpg"
- }
-];
+const phone="94772216826";
 
-let cart = [];
-
-function showProducts(){
- const area=document.getElementById("products");
-
- products.forEach((p,i)=>{
-  area.innerHTML+=`
-   <div class="card">
-    <img src="${p.image}" alt="${p.name}">
-    <h3>${p.name}</h3>
-    <p class="price">Rs. ${p.price.toLocaleString()}</p>
-    <button class="add-cart" onclick="addCart(${i})">
-     Add to Cart
-    </button>
-   </div>`;
- });
-}
-
-function addCart(i){
- const found=cart.find(item=>item.name===pr
+const products=[
+{name:"Print Rehine Tote Bag",price:1999,image:"Print-rehine-tote-bag.jpg"},
+{name:"Tote Bag 1",price:1499,image:"Tote bag 1.jpg"},
+{name:"Tote Bag 5",price:1499,image:"Tote bag 5.jpg"},
+{name:"Print Rehine Bag",price:1999,image:"Tote bag print rehine.jpg"},
+{name:"Tote Bag 3",price:1499,image:"Tote bag3.jpg"},
+{name:"Classic Tote Bag",price:1499,image:"Tote-bag.jpg"},
+{name:"Lip Shape Bag",price:2800,image:"lip shape bag jpg"},
+{name:"Printed Pouch",price:450,image:"printed-pouch.jpg"},
+{name:"No
